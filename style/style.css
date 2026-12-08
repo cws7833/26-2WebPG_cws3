@@ -1,0 +1,693 @@
+@font-face {
+  font-family: "Yangjin";
+  src: url("https://cdn.jsdelivr.net/gh/supernovice-lab/font@0.9/yangjin.woff") format("woff");
+  font-weight: normal;
+  font-display: swap;
+}
+body {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  background: #21100b;
+  font-family: "Yangjin", "Malgun Gothic", sans-serif;
+  font-synthesis: none;
+}
+.poster {
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  width: min(100vw, 177.778svh);
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: radial-gradient(
+    ellipse at 38% 68%,
+    #fa3620,
+    #f02117 72%,
+    #eb2215
+  );
+  color: #fff1ce;
+}
+.poster > * {
+  position: absolute;
+}
+.poster img {
+  max-width: none;
+}
+.stripes {
+  left: 77.1%;
+  width: 9.1%;
+  inset-block: 0;
+  background: repeating-linear-gradient(
+    90deg,
+    #fff0c7 0 0.84cqw,
+    transparent 0.84cqw 1.63cqw
+  );
+}
+/* Image boxes compensate for transparent margins in the original PNGs. */
+.orbit {
+  left: 37.836%;
+  top: 29.733%;
+  width: 63.44%;
+  height: 45.277%;
+}
+.ticket {
+  left: 5.51%;
+  top: 49.028%;
+  width: 36.216%;
+  height: 24.394%;
+}
+.mountains {
+  left: 0%;
+  top: 38.076%;
+  width: 100%;
+  height: 60.705%;
+}
+.building {
+  left: -1.332%;
+  top: 72.365%;
+  width: 40.188%;
+  height: 22.38%;
+}
+.launcher {
+  left: 59.031%;
+  top: 69.84%;
+  width: 43.204%;
+  height: 29.081%;
+}
+.ground {
+  left: 0%;
+  top: 55.859%;
+  width: 100%;
+  height: 82.487%;
+}
+.shuttle {
+  left: 66.657%;
+  top: 11.368%;
+  width: 31.019%;
+  height: 76.427%;
+}
+header {
+  left: 7.8%;
+  top: 10.4%;
+  font-weight: 900;
+}
+header p {
+  margin-left: 0.6cqw;
+  font-size: 2.65cqw;
+  line-height: 1.1;
+}
+h1 {
+  font-family: "Yangjin", "Malgun Gothic", sans-serif;
+  margin-top: 0.45cqw;
+  color: #ffcc06;
+  font-size: 9.65cqw;
+  letter-spacing: -0.075em;
+  font-weight: 1000;
+  line-height: 1.1;
+  -webkit-text-stroke: 0.22cqw currentColor;
+  text-shadow:
+    0.1cqw 0.1cqw #110d09,
+    0.2cqw 0.2cqw #110d09,
+    0.3cqw 0.3cqw #110d09,
+    0.4cqw 0.4cqw #110d09,
+    0.5cqw 0.5cqw #110d09,
+    0.6cqw 0.6cqw #110d09,
+    0.7cqw 0.7cqw #110d09,
+    0.8cqw 0.8cqw #110d09,
+    0.9cqw 0.9cqw #110d09,
+    1cqw 1cqw #110d09,
+    1.1cqw 1.1cqw #110d09,
+    1.2cqw 1.2cqw #110d09,
+    1.3cqw 1.3cqw #110d09,
+    1.4cqw 1.4cqw #110d09,
+    1.5cqw 1.5cqw #110d09,
+    1.6cqw 1.6cqw #110d09,
+    1.7cqw 1.7cqw #110d09,
+    1.8cqw 1.8cqw #110d09,
+    1.9cqw 1.9cqw #110d09,
+    2cqw 2cqw #110d09,
+    2.1cqw 2.1cqw #110d09,
+    2.2cqw 2.2cqw #110d09,
+    2.3cqw 2.3cqw #110d09,
+    2.4cqw 2.4cqw #110d09,
+    2.5cqw 2.5cqw #110d09,
+    2.6cqw 2.6cqw #110d09,
+    2.7cqw 2.7cqw #110d09,
+    2.8cqw 2.8cqw #110d09,
+    2.9cqw 2.9cqw #110d09,
+    3cqw 3cqw #110d09,
+    3.1cqw 3.1cqw #110d09,
+    3.2cqw 3.2cqw #110d09;
+}
+.route {
+  left: 9%;
+  top: 41.3%;
+  width: 50.5%;
+  display: flex;
+  text-align: center;
+  font-size: 1.7cqw;
+  font-weight: 800;
+}
+.route::before {
+  content: "";
+  position: absolute;
+  top: 1.88cqw;
+  left: -4.7%;
+  width: 110%;
+  height: 4.2cqw;
+  background: #05c5a1;
+  clip-path: polygon(
+    0 65%,
+    3% 24%,
+    96.5% 24%,
+    98.7% 0,
+    100% 0,
+    100% 22%,
+    97% 42%,
+    3.6% 42%,
+    1.4% 70%,
+    1.4% 85%,
+    0 85%
+  );
+}
+.route li {
+  flex: 1;
+  position: relative;
+}
+.route li::after {
+  content: "";
+  display: block;
+  margin: 0.8cqw auto 0;
+  width: 1.43cqw;
+  aspect-ratio: 1;
+  border: 0.12cqw solid #007879;
+  border-radius: 50%;
+  background: #fff2d4;
+}
+.details {
+  left: 10%;
+  top: 55.3%;
+  color: #17130f;
+  font-size: 1.78cqw;
+  line-height: 1.25;
+  font-weight: 750;
+}
+.prompt {
+  left: 32.5%;
+  top: 74%;
+  width: 35.4%;
+  padding: 0.38cqw;
+  background: #ffcb05;
+  text-align: center;
+}
+.prompt span {
+  display: block;
+  background: #100e0b;
+  font-weight: 800;
+  font-size: 2cqw;
+  line-height: 1.8;
+}
+.prompt b {
+  color: #ffcb05;
+}
+.prompt {
+  clip-path: polygon(9% 0, 100% 0, 91% 100%, 0 100%);
+}
+.prompt span {
+  clip-path: polygon(9% 0, 100% 0, 91% 100%, 0 100%);
+}
+
+.shuttle {
+  cursor: pointer;
+  pointer-events: none;
+}
+.shuttle .airframe {
+  width: 100%;
+  height: 100%;
+  transition:
+    transform 200ms ease-out,
+    filter 200ms ease-out;
+}
+/* A stationary silhouette keeps hover stable while the image rises. */
+.shuttle::after {
+  content: "";
+  position: absolute;
+  inset: -0.8cqw 0 0;
+  pointer-events: auto;
+  clip-path: polygon(
+    50% 4%,
+    58% 10%,
+    64% 24%,
+    66% 40%,
+    69% 57%,
+    91% 83%,
+    92% 89%,
+    65% 90%,
+    67% 98%,
+    32% 98%,
+    35% 90%,
+    8% 89%,
+    8% 82%,
+    28% 58%,
+    31% 42%,
+    37% 28%,
+    39% 15%
+  );
+}
+.shuttle:is(:hover, :focus-visible) .airframe {
+  transform: translateY(-0.8cqw);
+  filter: drop-shadow(0.3cqw 0.85cqw 0.4cqw rgb(45 13 4 / 48%));
+}
+.prompt {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 180ms ease,
+    visibility 180ms;
+}
+.shuttle:is(:hover, :focus-visible) + .prompt {
+  opacity: 1;
+  visibility: visible;
+}
+@media (prefers-reduced-motion: reduce) {
+  .shuttle .airframe,
+  .prompt {
+    transition: none;
+  }
+  .shuttle:is(:hover, :focus-visible) .airframe {
+    transform: none;
+  }
+}
+
+/* The star field starts one full poster height above the launch site. */
+.poster::before {
+  content: "";
+  position: absolute;
+  inset: -100% 0 0;
+  background:
+    radial-gradient(circle, #ffedc9 0 0.075cqw, transparent 0.12cqw) 0 0 / 11cqw
+      9cqw,
+    radial-gradient(circle, #bddaff 0 0.1cqw, transparent 0.15cqw) 3cqw 1cqw /
+      17cqw 13cqw,
+    linear-gradient(#081338 15%, #112a61 45%, #77425c 66%, #fa3620 100%);
+  transform: translateY(-50%);
+  visibility: hidden;
+}
+.poster.departing {
+  --ignition: 3s;
+}
+.departing::before {
+  visibility: visible;
+  animation: reveal-space 1.65s var(--ignition) cubic-bezier(0.5, 0, 0.2, 1)
+    both;
+}
+@keyframes reveal-space {
+  from {
+    transform: translateY(-50%);
+  }
+  to {
+    transform: translateY(50%);
+  }
+}
+.departing .shuttle {
+  cursor: default;
+  animation:
+    engine-shake 100ms linear 30,
+    lift-off 1.3s var(--ignition) ease-out forwards;
+}
+.departing .shuttle::after {
+  pointer-events: none;
+}
+.departing .shuttle .airframe {
+  transform: none;
+  filter: none;
+}
+.shuttle .airframe {
+  position: relative;
+  z-index: 1;
+}
+.shuttle .exhaust {
+  position: absolute;
+  left: 30%;
+  top: 92%;
+  width: 40%;
+  height: auto;
+  opacity: 0;
+  pointer-events: none;
+  transform-origin: 50% 9%;
+}
+.departing .exhaust {
+  animation:
+    ignite 0.32s var(--ignition) ease-out both,
+    flame-ripple 0.46s calc(var(--ignition) + 0.32s) ease-in-out infinite
+      alternate;
+}
+@keyframes ignite {
+  from {
+    opacity: 0;
+    transform: scaleY(0.08);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+@keyframes flame-ripple {
+  0%,
+  100% {
+    transform: scale(1, 1);
+  }
+  24% {
+    transform: skewX(-2deg) scale(0.98, 1.06);
+  }
+  59% {
+    transform: skewX(1.4deg) scale(1.035, 0.91);
+  }
+  81% {
+    transform: skewX(-0.8deg) scale(0.99, 1.03);
+  }
+}
+.departing .stripes {
+  animation: stripes-away var(--ignition) cubic-bezier(0.35, 0.05, 0.72, 1)
+    forwards;
+}
+@keyframes stripes-away {
+  to {
+    transform: translateY(101%);
+    visibility: hidden;
+  }
+}
+@keyframes engine-shake {
+  25% {
+    transform: translate(0.13cqw, -0.07cqw) rotate(0.16deg);
+  }
+  75% {
+    transform: translate(-0.13cqw, 0.07cqw) rotate(-0.16deg);
+  }
+}
+@keyframes lift-off {
+  to {
+    transform: translateY(-4cqw);
+  }
+}
+
+.departing header,
+.departing .details {
+  animation: fade-copy 0.85s ease-in both;
+}
+.departing header {
+  animation-delay: 0.25s;
+}
+@keyframes fade-copy {
+  to {
+    opacity: 0;
+  }
+}
+.departing .shuttle + .prompt {
+  visibility: hidden;
+  opacity: 0;
+}
+.departing .route {
+  transform-origin: left center;
+  animation: retract-route 0.9s 0.65s ease-in both;
+}
+@keyframes retract-route {
+  to {
+    clip-path: inset(-50% 110% -100% -10%);
+    opacity: 0;
+  }
+  from {
+    clip-path: inset(-50% -10% -100% -10%);
+  }
+}
+.departing .ticket {
+  animation: eject-ticket 0.9s 0.95s cubic-bezier(0.5, -0.12, 0.8, 0.5) both;
+}
+@keyframes eject-ticket {
+  to {
+    transform: translateX(-125%) rotate(-12deg);
+    opacity: 0;
+  }
+}
+.departing .orbit {
+  animation: sweep-orbit 1.35s 1.2s ease-in both;
+}
+@keyframes sweep-orbit {
+  to {
+    transform: translate(90%, -45%) rotate(-14deg) scale(0.65);
+    opacity: 0;
+  }
+}
+
+.departing :is(.ground, .building, .launcher, .mountains) {
+  animation: ground-away 1.55s var(--ignition)
+    cubic-bezier(0.55, 0.02, 0.82, 0.6) forwards;
+}
+@keyframes ground-away {
+  to {
+    transform: translateY(58cqw);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .departing .shuttle {
+    animation: none;
+    isolation: isolate;
+  }
+  .departing :is(.route, .ticket, .orbit) {
+    animation: fade-copy 0.25s both;
+  }
+  .departing :is(.ground, .building, .launcher, .mountains) {
+    animation: fade-copy 0.25s var(--ignition) both;
+  }
+  .departing .exhaust {
+    animation: ignite 0.01ms var(--ignition) both;
+  }
+  .departing .stripes {
+    animation-duration: 0.01ms;
+  }
+  .departing::before {
+    animation-duration: 0.01ms;
+  }
+}
+
+/* Show the first stop when the moving sky has settled. */
+.station {
+  inset: 0;
+  pointer-events: none;
+}
+.station[hidden] {
+  display: none;
+}
+.planet-image {
+  position: absolute;
+  left: 20.5%;
+  top: 39%;
+  translate: -50% -50%;
+  width: var(--planet-width);
+  height: auto;
+  object-fit: contain;
+}
+/* Image widths compensate for each PNG's transparent margins. */
+.planet-image[src$="/mercury.png"] {
+  --planet-width: 15.4%;
+}
+.planet-image[src$="/mars.png"] {
+  --planet-width: 20.5%;
+}
+.planet-image[src$="/venus.png"] {
+  --planet-width: 23.6%;
+}
+.planet-image[src$="/earth.png"] {
+  --planet-width: 37%;
+}
+.planet-image[src$="/neptune.png"] {
+  --planet-width: 45%;
+}
+.planet-image[src$="/uranus.png"] {
+  --planet-width: 46.7%;
+}
+.planet-image[src$="/saturn.png"] {
+  --planet-width: 50.4%;
+}
+.planet-image[src$="/jupiter.png"] {
+  --planet-width: 46.6%;
+}
+.planet-info {
+  position: absolute;
+  left: 39.5%;
+  top: 21%;
+  width: 31%;
+  font-weight: 800;
+}
+.station-caption {
+  font-size: 2cqw;
+  line-height: 1.35;
+}
+.planet-info h2 {
+  font-family: "Yangjin", "Malgun Gothic", sans-serif;
+  margin: 1.95cqw 0 0.9cqw;
+  color: #ffcc06;
+  font-size: 10.5cqw;
+  line-height: 1;
+  letter-spacing: -0.07em;
+  text-shadow: 0.5cqw 0.55cqw #100e0b;
+}
+.planet-summary {
+  white-space: pre-line;
+  word-break: keep-all;
+  border-left: 0.46cqw solid #ffcc06;
+  padding-left: 1.3cqw;
+  font-size: 1.64cqw;
+  line-height: 1.55;
+}
+.arrived .route {
+  z-index: 2;
+  top: 78.5%;
+  left: 9.5%;
+  width: 55%;
+  animation: station-in 0.45s ease-out both;
+}
+.arrived .route li[aria-current]::after {
+  background: #ffcc06;
+  border-color: #15120d;
+  box-shadow: 0 0 0 0.16cqw #15120d;
+}
+.route button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.route button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.planet-image[hidden] {
+  display: none;
+}
+@keyframes station-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .arrived .route {
+    animation: none;
+  }
+}
+
+.travel-sky {
+  display: none;
+  inset: -480cqw 0 -56.25cqw;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    #182c60,
+    #081338 30%,
+    #192753 60%,
+    #091638
+  );
+}
+.sky-star {
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  translate: -50% 50%;
+}
+.departing .travel-sky {
+  display: block;
+  animation: launch-sky 2s var(--ignition) cubic-bezier(0.45, 0, 0.2, 1) both;
+}
+.star-glint {
+  position: absolute;
+  width: 1.15cqw;
+  aspect-ratio: 1;
+  translate: -50% 50%;
+  opacity: 0;
+  background: #fff5da;
+  clip-path: polygon(
+    50% 0,
+    60% 39%,
+    100% 50%,
+    60% 61%,
+    50% 100%,
+    40% 61%,
+    0 50%,
+    40% 39%
+  );
+}
+@keyframes launch-sky {
+  from {
+    opacity: 0;
+    translate: 0 -56.25cqw;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* Mercury is one poster height above the launch site in the opening scene. */
+.space-scene {
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  transform: translateY(-100%);
+}
+.space-scene > * {
+  position: absolute;
+}
+.poster::before {
+  content: none;
+}
+.departing .space-scene {
+  animation: reach-mercury 2s var(--ignition) cubic-bezier(0.45, 0, 0.2, 1) both;
+}
+@keyframes reach-mercury {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .departing :is(.ground, .building, .launcher, .mountains) {
+    animation-duration: 2s;
+    animation-timing-function: cubic-bezier(0.45, 0, 0.2, 1);
+  }
+  @keyframes ground-away {
+    to {
+      transform: translateY(56.25cqw);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .departing .space-scene,
+  .departing .travel-sky {
+    animation-duration: 1ms;
+  }
+}
+.departing:not(.arrived) .planet-info {
+  animation: station-in 0.45s calc(var(--ignition) + 1.55s) ease-out both;
+}
+
+/* The document supplies the travel distance while the poster stays in view. */
+body.scroll-journey {
+  height: 2200svh; /* One viewport plus 300svh for each of seven legs. */
+  overflow-anchor: none;
+}
+.scroll-journey .poster {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  height: min(56.25vw, 100svh);
+}
+html:has(.scroll-journey) {
+  scrollbar-width: none;
+  overscroll-behavior-y: none;
+}
