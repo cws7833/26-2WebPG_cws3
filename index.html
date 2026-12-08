@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>태양계 순환선</title>
+  <link rel="stylesheet" href="style/reset.css">
+  <link rel="stylesheet" href="style/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<main class="poster" aria-labelledby="title">
+  <div class="travel-sky" aria-hidden="true"></div>
+  <div class="stripes" aria-hidden="true"></div>
+  <img class="orbit" src="assets/Ground_orbit.png" alt="">
+  <header><p>차세대 특급 노선</p><h1 id="title">태양계 순환선</h1></header>
+  <ol class="route" aria-label="정차 순서">
+    <li>수성</li>
+    <li>금성</li>
+    <li>지구</li>
+    <li>화성</li>
+    <li>목성</li>
+    <li>토성</li>
+    <li>천왕성</li>
+    <li>해왕성</li>
+  </ol>
+  <img class="ticket" src="assets/Ground_Ticket.png" alt="">
+  <p class="details">일시 : 2077.03.20<br>정원 : 50명<br>가격 : 공식 홈페이지 참고</p>
+  <img class="mountains" src="assets/Ground_Mountain.png" alt="">
+  <img class="building" src="assets/Ground_Building.png" alt="천문관측소">
+  <img class="launcher" src="assets/Ground_Launcher.png" alt="발사대">
+  <img class="ground" src="assets/Ground_Ground.png" alt="">
+  <div class="space-scene">
+  <section class="station" aria-labelledby="station-name" hidden>
+    <img class="planet-image" src="assets/planets/mercury.png" alt="">
+    <img class="planet-image" src="assets/planets/venus.png" alt="" hidden>
+    <img class="planet-image" src="assets/planets/earth.png" alt="" hidden>
+    <img class="planet-image" src="assets/planets/mars.png" alt="" hidden>
+    <img class="planet-image" src="assets/planets/jupiter.png" alt="" hidden>
+    <img class="planet-image" src="assets/planets/saturn.png" alt="" hidden>
+    <img class="planet-image" src="assets/planets/uranus.png" alt="" hidden>
+    <img class="planet-image" src="assets/planets/neptune.png" alt="" hidden>
+    <div class="planet-info" aria-live="polite" aria-atomic="true">
+      <p class="station-caption"></p>
+      <h2 id="station-name"></h2>
+      <p class="planet-summary"></p>
+    </div>
+  </section>
+  </div>
+  <button type="button" class="shuttle" aria-label="우주왕복선 발사" aria-describedby="launch-prompt"><img class="exhaust" src="assets/SpaceShuttle_fire.png" alt=""><img class="airframe" src="assets/SpaceShuttle.png" alt=""></button>
+  <p class="prompt" id="launch-prompt"><span>클릭하여 여행을 시작하세요. <b>❯❯❯</b></span></p>
+</main>
+</body>
+</html>
+
