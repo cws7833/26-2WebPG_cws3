@@ -56,6 +56,20 @@ body {
   width: 36.216%;
   height: 24.394%;
 }
+.ticket img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.ticket-caption {
+  position: absolute;
+  left: 82.23%;
+  top: 65%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 0.82cqw;
+  color: #17130f;
+}
 .mountains {
   left: 0%;
   top: 38.076%;

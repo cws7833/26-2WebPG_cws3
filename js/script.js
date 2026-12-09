@@ -69,7 +69,7 @@ function syncScroll() {
   const distance = Math.max(0, Math.min(1, fraction)) * (planets.length - 1);
   const stop = Math.floor(distance);
   // Hold the first and last quarter of each leg at their respective stops.
-  const t = Math.max(0, Math.min(1, (distance - stop - 0.15) / 0.7));
+  const t = Math.max(0, Math.min(1, (distance - stop - 0.25) / 0.5));
   renderPosition(stop + t * t * (3 - 2 * t));
 }
 
